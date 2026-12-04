@@ -8,8 +8,7 @@ phases:
   install:
     runtime-versions:
       java: corretto21
-      # 3.4.12 is current default
-      # ruby: 3.4.12
+      ruby: 3.4.13
 
   pre_build:
     on-failure: ABORT
